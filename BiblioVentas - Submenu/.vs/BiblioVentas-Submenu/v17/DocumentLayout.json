@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\EXAM-FINAL-V2-main\\BiblioVentas - Submenu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D5B34C-DD62-4910-9DC2-71ABA787A033}|BiblioVentas-Submenu.csproj|C:\\Users\\USUARIO\\Desktop\\EXAM-FINAL-V2-main\\BiblioVentas - Submenu\\submenuventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3D5B34C-DD62-4910-9DC2-71ABA787A033}|BiblioVentas-Submenu.csproj|solutionrelative:submenuventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D5B34C-DD62-4910-9DC2-71ABA787A033}|BiblioVentas-Submenu.csproj|c:\\users\\usuario\\desktop\\exam-final-v2-main\\biblioventas - submenu\\submenus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3D5B34C-DD62-4910-9DC2-71ABA787A033}|BiblioVentas-Submenu.csproj|solutionrelative:submenus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Submenus.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\EXAM-FINAL-V2-main\\BiblioVentas - Submenu\\Submenus.cs",
+              "RelativeDocumentMoniker": "Submenus.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\EXAM-FINAL-V2-main\\BiblioVentas - Submenu\\Submenus.cs",
+              "RelativeToolTip": "Submenus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T23:21:22.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SubmenuVentas.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\EXAM-FINAL-V2-main\\BiblioVentas - Submenu\\SubmenuVentas.cs",
+              "RelativeDocumentMoniker": "SubmenuVentas.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\EXAM-FINAL-V2-main\\BiblioVentas - Submenu\\SubmenuVentas.cs",
+              "RelativeToolTip": "SubmenuVentas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T03:25:20.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
